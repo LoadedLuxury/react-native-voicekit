@@ -1,0 +1,1 @@
+{"version":3,"file":"voice-error.d.ts","sourceRoot":"","sources":["../../../src/utils/voice-error.ts"],"names":[],"mappings":"AACA,OAAO,KAAK,EAAE,oBAAoB,EAAE,MAAM,iBAAiB,CAAC;AAE5D,cAAM,UAAW,SAAQ,KAAK;IAC5B,IAAI,EAAE,oBAAoB,CAAC;IAC3B,OAAO,CAAC,EAAE,GAAG,CAAC;gBAEF,OAAO,EAAE,MAAM,EAAE,IAAI,EAAE,oBAAoB,EAAE,OAAO,CAAC,EAAE,GAAG;CAKvE;AAED,eAAe,UAAU,CAAC"}

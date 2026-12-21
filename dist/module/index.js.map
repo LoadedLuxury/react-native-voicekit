@@ -1,0 +1,1 @@
+{"version":3,"names":["useVoice","NativeVoiceErrorCode","VoiceErrorCode","default","VoiceError","VoiceKit"],"sourceRoot":"../../src","sources":["index.ts"],"mappings":";;AAAA,cAAc,cAAc;AAC5B,SAASA,QAAQ,QAAQ,mBAAmB;AAE5C,SAASC,oBAAoB,IAAIC,cAAc,QAAQ,gBAAgB;AACvE,SAASC,OAAO,IAAIC,UAAU,QAAQ,qBAAqB;AAC3D,SAASD,OAAO,IAAIE,QAAQ,QAAQ,aAAa","ignoreList":[]}
